@@ -1,0 +1,7 @@
+﻿  test.c
+C:\Users\64868\Documents\学习\homework.c\2024-11-24\2024-11-24\test.c(121,9): warning C4477: “printf”: 格式字符串“%d”需要类型“int”的参数，但可变参数 1 拥有了类型“size_t”
+      C:\Users\64868\Documents\学习\homework.c\2024-11-24\2024-11-24\test.c(121,9):
+      请考虑在格式字符串中使用“%zd”
+  
+C:\Users\64868\Documents\学习\homework.c\2024-11-24\2024-11-24\test.c(120,12): warning C4133: “初始化”: 从“int *”到“S *”的类型不兼容
+  2024-11-24.vcxproj -> C:\Users\64868\Documents\学习\homework.c\2024-11-24\x64\Debug\2024-11-24.exe

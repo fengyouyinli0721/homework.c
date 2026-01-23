@@ -1,0 +1,10 @@
+﻿test.obj : error LNK2005: QueueBack 已经在 queue.obj 中定义
+test.obj : error LNK2005: QueueDestroy 已经在 queue.obj 中定义
+test.obj : error LNK2005: QueueEmpty 已经在 queue.obj 中定义
+test.obj : error LNK2005: QueueFront 已经在 queue.obj 中定义
+test.obj : error LNK2005: QueueInit 已经在 queue.obj 中定义
+test.obj : error LNK2005: QueuePop 已经在 queue.obj 中定义
+test.obj : error LNK2005: QueuePush 已经在 queue.obj 中定义
+test.obj : error LNK2005: QueueSize 已经在 queue.obj 中定义
+MSVCRTD.lib(exe_main.obj) : error LNK2019: 无法解析的外部符号 main，函数 "int __cdecl invoke_main(void)" (?invoke_main@@YAHXZ) 中引用了该符号
+C:\Users\64868\Documents\学习\homework.c\2026-1-12\x64\Debug\2026-1-12.exe : fatal error LNK1120: 1 个无法解析的外部命令

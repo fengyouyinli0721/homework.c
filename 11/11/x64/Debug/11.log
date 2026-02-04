@@ -1,0 +1,3 @@
+﻿  源.c
+C:\Users\64868\Documents\学习\homework.c\11\11\源.c(32,11): warning C4244: “函数”: 从“time_t”转换到“unsigned int”，可能丢失数据
+  11.vcxproj -> C:\Users\64868\Documents\学习\homework.c\11\x64\Debug\11.exe

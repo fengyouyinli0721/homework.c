@@ -1,0 +1,4 @@
+﻿  list.c
+C:\Users\64868\Documents\学习\homework.c\2025-12-22\2025-12-22\list.c(16,19): warning C4244: “函数”: 从“double”转换到“variable”，可能丢失数据
+C:\Users\64868\Documents\学习\homework.c\2025-12-22\2025-12-22\list.c(85,18): warning C4028: 形参 1 与声明不一致
+  2025-12-22.vcxproj -> C:\Users\64868\Documents\学习\homework.c\2025-12-22\x64\Debug\2025-12-22.exe

@@ -1,0 +1,5 @@
+﻿  1.c
+C:\Users\64868\Documents\学习\homework.c\2025-10-23\2025-10-23\1.c(6,7): error C2102: “&”要求左值
+C:\Users\64868\Documents\学习\homework.c\2025-10-23\2025-10-23\1.c(6,4): error C2102: “&”要求左值
+C:\Users\64868\Documents\学习\homework.c\2025-10-23\2025-10-23\1.c(6,14): warning C4047: “=”:“int (***)[5]”与“int *”的间接级别不同
+C:\Users\64868\Documents\学习\homework.c\2025-10-23\2025-10-23\1.c(6,2): error C2106: “=”: 左操作数必须为左值

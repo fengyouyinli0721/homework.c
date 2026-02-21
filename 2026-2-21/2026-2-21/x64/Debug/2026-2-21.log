@@ -1,0 +1,15 @@
+﻿  data.cpp
+C:\Users\64868\Documents\学习\homework.c\2026-2-21\2026-2-21\data.cpp(3,23): error C2572: “Date::Date”: 重定义默认参数 : 参数 1
+      C:\Users\64868\Documents\学习\homework.c\2026-2-21\2026-2-21\data.h(33,2):
+      参见“Date::Date”的声明
+  
+C:\Users\64868\Documents\学习\homework.c\2026-2-21\2026-2-21\data.cpp(3,40): error C2572: “Date::Date”: 重定义默认参数 : 参数 2
+      C:\Users\64868\Documents\学习\homework.c\2026-2-21\2026-2-21\data.h(33,2):
+      参见“Date::Date”的声明
+  
+C:\Users\64868\Documents\学习\homework.c\2026-2-21\2026-2-21\data.cpp(3,52): error C2572: “Date::Date”: 重定义默认参数 : 参数 3
+      C:\Users\64868\Documents\学习\homework.c\2026-2-21\2026-2-21\data.h(33,2):
+      参见“Date::Date”的声明
+  
+  test.cpp
+  正在生成代码...

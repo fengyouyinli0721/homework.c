@@ -8,7 +8,7 @@ public:
 
 	void print()
 	{
-		cout << _year << '年' << _month << "月" << _day << "日" << endl;
+		cout << _year << "年" << _month << "月" << _day << "日" << endl;
 	}
 	// 获取某年某月的天数
 	bool CheckDay()
@@ -32,12 +32,11 @@ public:
 
 	Date(int year = 1900, int month = 1, int day = 1);
 
-
 	// 拷贝构造函数
 
   // d2(d1)
 
-	//Date(const Date& d);
+	Date(const Date& d);
 
 
 
@@ -143,6 +142,11 @@ public:
 
 	int operator-(const Date& d);
 
+
+	friend ostream& operator<<(ostream& out,const Date& d);
+
+	friend istream& operator >> (istream& in, Date& d);
+
 private:
 
 	int _year;
@@ -152,3 +156,5 @@ private:
 	int _day;
 
 };
+
+int GetTwoDay();

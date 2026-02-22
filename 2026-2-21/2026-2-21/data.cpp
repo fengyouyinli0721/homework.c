@@ -1,18 +1,18 @@
 #define _CRT_SECURE_NO_WARNINGS
 #include"data.h"
-Date::Date(int year = 1900,int month = 1,int day = 1)
+Date::Date(int year ,int month,int day)
 {
 	_year = year;
 	_month = month;
 	_day = day;
 }
 
-//Date::Date(const Date& d)
-//{
-//	_year = d._year;
-//	_month = d._month;
-//	_day = d._day;
-//}
+Date::Date(const Date& d)
+{
+	_year = d._year;
+	_month = d._month;
+	_day = d._day;
+}
 
 // 赋值运算符重载
 
@@ -23,6 +23,7 @@ Date& Date::operator=(const Date& d)
 	_year = d._year;
 	_month = d._month;
 	_day = d._day;
+	return* this;
 }
 // 析构函数
 
@@ -36,37 +37,29 @@ Date::~Date()
 
 Date& Date::operator+=(int day)
 {
-	if (day < 0)
-	{
-		_day -= -day;
-		return *this;
-	}
-	_day += day;
-	while (_day > GetMonthDay(_year, _month))
-	{
-		_day -= GetMonthDay(_year, _month);
-		_month++;
-		if (_month == 13)
-		{
-			_month = 1;
-			_year++;
-		}
-	}
+	*this = *this + day;
+	return *this;
 }
-
-
-
-// 日期+天数
 
 Date Date::operator+(int day)
 {
 	Date tmp = *this;
 	if (day < 0)
 	{
-		tmp._day -= -day;
+		tmp += -day;
 		return tmp;
 	}
 	tmp._day += day;
+	while (tmp._day > GetMonthDay(tmp._year, tmp._month))
+	{
+		tmp._day -= day;
+		tmp._month++;
+		if (tmp._month == 13)
+		{
+			tmp._year++;
+			tmp._month = 1;
+		}
+	}
 	return tmp;
 }
 
@@ -79,10 +72,10 @@ Date Date::operator-(int day)
 	Date tmp = *this;
 	if (day < 0)
 	{
-		tmp._day += -day;
+		tmp += -day;
 		return tmp;
 	}
-	tmp._day -= day;
+	tmp -= day;
 	return tmp;
 }
 
@@ -90,6 +83,11 @@ Date Date::operator-(int day)
 
 Date& Date::operator-=(int day)
 {
+	if (day < 0)
+	{
+		*this += -day;
+		return *this;
+	}
 	_day -= day;
 	while (_day < 0)
 	{
@@ -101,6 +99,7 @@ Date& Date::operator-=(int day)
 		}
 		_day += GetMonthDay(_year, _month);
 	}
+	return *this;
 }
 
 
@@ -109,7 +108,7 @@ Date& Date::operator-=(int day)
 
 Date& Date::operator++()
 {
-	this->_day++;
+	*this += 1;
 	return *this;
 }
 
@@ -120,7 +119,7 @@ Date& Date::operator++()
 Date Date::operator++(int)
 {
 	Date tmp = *this;
-	this->_day++;
+	*this += 1;
 	return tmp;
 }
 
@@ -180,7 +179,7 @@ bool Date::operator==(const Date& d)
 
 bool Date::operator>=(const Date& d)
 {
-	return !(*this < d);
+	return *this > d || *this == d;
 }
 
 
@@ -231,5 +230,26 @@ int Date::operator-(const Date& d)
 		min++;
 		n++;
 	}
-	return n;
+	return n*flag;
+}
+
+int GetTwoDay()
+{
+	Date d;
+	Date b;
+	cin >> b >> d;
+	return b - d;
+}
+
+ostream& operator<<(ostream& out,const Date& d)
+{
+	out << d._year << "年" << d._month << "月" << d._day << "日" << endl;
+	return out;
+}
+
+istream& operator >> (istream& in, Date& d)
+{
+	cout << "Please input a new day" << endl;
+	in >> d._year >> d._month >> d._day;
+	return in;
 }

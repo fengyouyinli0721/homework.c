@@ -1,0 +1,4 @@
+﻿  test.cpp
+C:\Users\64868\Documents\学习\homework.c\2026-3-5\2026-3-5\test.cpp(18,30): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+C:\Users\64868\Documents\学习\homework.c\2026-3-5\2026-3-5\test.cpp(30,24): warning C4267: “=”: 从“size_t”转换到“int”，可能丢失数据
+  2026-3-5.vcxproj -> C:\Users\64868\Documents\学习\homework.c\2026-3-5\x64\Debug\2026-3-5.exe

@@ -18,6 +18,10 @@ namespace bit
         {
             _capacity = strlen(str);
             _str = new char[_capacity + 1];
+            for (int a = 0; a < _capacity; a++)
+            {
+                _str[a] = str[a];
+            }
             _size = _capacity;
         }
 

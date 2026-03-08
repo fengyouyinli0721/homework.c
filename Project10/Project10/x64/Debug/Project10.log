@@ -1,0 +1,17 @@
+﻿  string.cpp
+C:\Users\64868\Documents\学习\homework.c\Project10\Project10\string.h(21,12): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+  (编译源文件“string.cpp”)
+  
+C:\Users\64868\Documents\学习\homework.c\Project10\Project10\string.cpp(13,16): warning C4267: “=”: 从“size_t”转换到“int”，可能丢失数据
+C:\Users\64868\Documents\学习\homework.c\Project10\Project10\string.cpp(27,11): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+C:\Users\64868\Documents\学习\homework.c\Project10\Project10\string.cpp(66,11): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+C:\Users\64868\Documents\学习\homework.c\Project10\Project10\string.cpp(77,14): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+C:\Users\64868\Documents\学习\homework.c\Project10\Project10\string.cpp(101,10): warning C4309: “return”: 截断常量值
+C:\Users\64868\Documents\学习\homework.c\Project10\Project10\string.cpp(106,12): warning C4244: “return”: 从“__int64”转换到“int”，可能丢失数据
+  test.cpp
+C:\Users\64868\Documents\学习\homework.c\Project10\Project10\string.h(21,12): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+  (编译源文件“test.cpp”)
+  
+  正在生成代码...
+C:\Users\64868\Documents\学习\homework.c\Project10\Project10\string.h(84,1): warning C4717: “gal::string::string”: 如递归所有控件路径，函数将导致运行时堆栈溢出
+  Project10.vcxproj -> C:\Users\64868\Documents\学习\homework.c\Project10\x64\Debug\Project10.exe

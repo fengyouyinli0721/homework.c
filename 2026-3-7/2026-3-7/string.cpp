@@ -103,6 +103,7 @@ namespace bit
 			while (end >= pos2)
 			{
 				_str[end] = _str[end - len];
+				end--;
 			}
 			for (int a = pos; a < len + pos; a++)
 			{

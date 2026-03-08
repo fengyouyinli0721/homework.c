@@ -1,2 +1,16 @@
-﻿  test.cpp
+﻿  string.cpp
+C:\Users\64868\Documents\学习\homework.c\2026-3-7\2026-3-7\string.cpp(45,11): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+C:\Users\64868\Documents\学习\homework.c\2026-3-7\2026-3-7\string.cpp(50,14): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+C:\Users\64868\Documents\学习\homework.c\2026-3-7\2026-3-7\string.cpp(64,15): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+C:\Users\64868\Documents\学习\homework.c\2026-3-7\2026-3-7\string.cpp(71,15): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+C:\Users\64868\Documents\学习\homework.c\2026-3-7\2026-3-7\string.cpp(89,13): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+C:\Users\64868\Documents\学习\homework.c\2026-3-7\2026-3-7\string.cpp(90,12): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+C:\Users\64868\Documents\学习\homework.c\2026-3-7\2026-3-7\string.cpp(100,12): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+C:\Users\64868\Documents\学习\homework.c\2026-3-7\2026-3-7\string.cpp(101,13): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+C:\Users\64868\Documents\学习\homework.c\2026-3-7\2026-3-7\string.cpp(102,12): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+C:\Users\64868\Documents\学习\homework.c\2026-3-7\2026-3-7\string.cpp(108,15): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+C:\Users\64868\Documents\学习\homework.c\2026-3-7\2026-3-7\string.cpp(116,13): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+C:\Users\64868\Documents\学习\homework.c\2026-3-7\2026-3-7\string.cpp(117,12): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+  test.cpp
+  正在生成代码...
   2026-3-7.vcxproj -> C:\Users\64868\Documents\学习\homework.c\2026-3-7\x64\Debug\2026-3-7.exe

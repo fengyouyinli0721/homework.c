@@ -303,17 +303,16 @@ namespace gal
 				push_back(e);
 			}
 		}
+		list(initializer_list<T> v)
+		{
+			empty_init();
+			for (auto& e : v)
+			{
+				push_back(e);
+			}
+		}
 	private:
 		node* _head;
 		size_t _size;
     };
-	template<class container>
-	void print_container(const container& v)
-	{
-		for (auto& e : v)
-		{
-			cout << e << " ";
-		}
-		cout << endl;
-	}
 }

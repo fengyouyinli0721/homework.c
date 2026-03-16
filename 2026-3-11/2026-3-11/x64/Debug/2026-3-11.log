@@ -1,0 +1,9 @@
+﻿  test.cpp
+C:\Users\64868\Documents\学习\homework.c\2026-3-11\2026-3-11\test.cpp(135,11): error C2440: “=”: 无法从“list_node<double> *”转换为“list_node<int> *”
+      C:\Users\64868\Documents\学习\homework.c\2026-3-11\2026-3-11\test.cpp(135,11):
+      指向的类型不相关; 转换需要 reinterpret_cast、C 样式强制转换或带圆括号的函数样式强制转换
+  
+C:\Users\64868\Documents\学习\homework.c\2026-3-11\2026-3-11\test.cpp(138,12): error C2440: “=”: 无法从“list_node<int> *”转换为“list_node<double> *”
+      C:\Users\64868\Documents\学习\homework.c\2026-3-11\2026-3-11\test.cpp(138,12):
+      指向的类型不相关; 转换需要 reinterpret_cast、C 样式强制转换或带圆括号的函数样式强制转换
+  

@@ -1,0 +1,4 @@
+﻿  test.cpp
+C:\Users\64868\Documents\学习\homework.c\2026-3-18\2026-3-18\test.cpp(279,9): warning C4477: “printf”: 格式字符串“%p”需要类型“void *”的参数，但可变参数 1 拥有了类型“int”
+C:\Users\64868\Documents\学习\homework.c\2026-3-18\2026-3-18\test.cpp(280,9): warning C4477: “printf”: 格式字符串“%p”需要类型“void *”的参数，但可变参数 1 拥有了类型“int”
+  2026-3-18.vcxproj -> C:\Users\64868\Documents\学习\homework.c\2026-3-18\Debug\2026-3-18.exe

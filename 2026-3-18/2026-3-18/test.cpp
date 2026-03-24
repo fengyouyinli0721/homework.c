@@ -1,6 +1,164 @@
-#define _CRT_SECURE_NO_WARNINGS
+ï»¿//#define _CRT_SECURE_NO_WARNINGS
 #include<iostream>
 using namespace std;
+////struct A
+////{
+////	virtual void func()
+////	{
+////		cout << "A" << endl;
+////	}
+////};
+////struct B :A
+////{
+////	virtual void  func()
+////	{
+////		cout << "B" << endl;
+////	}
+////};
+////struct C :A
+////{
+////	virtual void func()
+////	{
+////		cout << "C" << endl;
+////	}
+////};
+//////è¿™é‡Œå¿…é¡»æ˜¯çˆ¶ç±»çš„æŒ‡é’ˆ
+////void put(A* a)
+////{
+////	a->func();
+////}
+////int main()
+////{
+////	B b;
+////	C c;
+////	put(&b);
+////	put(&c);
+////	return 0;
+////}
+////struct galgame
+////{
+////	virtual void role()
+////	{
+////		cout << "nothing" << endl;
+////	}
+////};
+////struct xinbai:galgame
+////{
+////	virtual void role()
+////	{
+////		cout << "yinli" << endl;
+////    }
+////};
+////struct rewrite :galgame
+////{
+////	virtual void role()
+////	{
+////		cout << "xiaoliao" << endl;
+////	}
+////};
+////void love(galgame* x)
+////{
+////	x->role();
+////}
+////int main()
+////{
+////	xinbai a;
+////	rewrite b;
+////	love(&a);
+////	love(&b);
+////	return 0;
+////}
+////class A {};
+//// class B : public A {};
+////
+//// class Person {
+////public:
+////	//ç”¨Personä½œè¿”å›å€¼ä¹Ÿæ˜¯å¯ä»¥çš„
+////	virtual A * BuyTicket()
+////		 {
+////		 cout << "ä¹°ç¥¨-å…¨ä»·" << endl;
+////		 return nullptr;
+////		 }
+////	
+////};
+////
+//// class Student : public Person {
+//// public:
+////	 //ç”¨Studentä½œè¿”å›å€¼ä¹Ÿæ˜¯ä¹Ÿå¯ä»¥çš„
+////	 virtual B * BuyTicket()
+////		 {
+////		 cout << "ä¹°ç¥¨-æ‰“æŠ˜" << endl;
+////		 return nullptr;
+////		 }
+////	
+////};
+////
+//// void Func(Person * ptr)
+////{
+////	 ptr->BuyTicket();
+////	 }
+//// int main()
+//// {
+////	 Person ps;
+////	 Student st;
+////	
+////		 Func(&ps);
+////	 Func(&st);
+////	
+////		 return 0;
+////	}
+////struct A
+////{
+////	 virtual ~A()
+////	{
+////		cout << "~A()" << endl;
+////	}
+////};
+////struct B:A
+////{
+////	virtual ~B()
+////	{
+////		cout << "~B()" << endl;
+////		delete a;
+////    }
+////	int* a;
+////};
+////int main()
+////{
+////	A* a = new A;
+////	A* b = new B;
+////	delete a;
+////	delete b;
+////	return 0;
+////}
+////struct A
+////{
+////	virtual void func()
+////	{
+////		cout << "A" << endl;
+////	}
+////	int _a;
+////};
+////struct B:A
+////{
+////	virtual void func()
+////	{
+////		cout << "B:A" << endl;
+////	}
+////	int _b;
+////};
+////struct C :A
+////{
+////	virtual void func()
+////	{
+////		cout << "C:A" << endl;
+////	}
+////	int _c;
+////};
+////void func(A* _a)
+////{
+////	_a->func();
+////}
 //struct A
 //{
 //	virtual void func()
@@ -8,154 +166,120 @@ using namespace std;
 //		cout << "A" << endl;
 //	}
 //};
-//struct B :A
+//struct B 
 //{
-//	virtual void  func()
+//	 void func()
 //	{
-//		cout << "B" << endl;
+//		cout << "A" << endl;
 //	}
 //};
-//struct C :A
-//{
-//	virtual void func()
-//	{
-//		cout << "C" << endl;
-//	}
-//};
-////ÕâÀï±ØĞëÊÇ¸¸ÀàµÄÖ¸Õë
-//void put(A* a)
-//{
-//	a->func();
-//}
 //int main()
 //{
 //	B b;
-//	C c;
-//	put(&b);
-//	put(&c);
+//	b.func();
 //	return 0;
 //}
-//struct galgame
-//{
-//	virtual void role()
-//	{
-//		cout << "nothing" << endl;
-//	}
-//};
-//struct xinbai:galgame
-//{
-//	virtual void role()
-//	{
-//		cout << "yinli" << endl;
-//    }
-//};
-//struct rewrite :galgame
-//{
-//	virtual void role()
-//	{
-//		cout << "xiaoliao" << endl;
-//	}
-//};
-//void love(galgame* x)
-//{
-//	x->role();
-//}
-//int main()
-//{
-//	xinbai a;
-//	rewrite b;
-//	love(&a);
-//	love(&b);
-//	return 0;
-//}
-//class A {};
-// class B : public A {};
-//
-// class Person {
-//public:
-//	//ÓÃPerson×÷·µ»ØÖµÒ²ÊÇ¿ÉÒÔµÄ
-//	virtual A * BuyTicket()
-//		 {
-//		 cout << "ÂòÆ±-È«¼Û" << endl;
-//		 return nullptr;
-//		 }
-//	
-//};
-//
-// class Student : public Person {
-// public:
-//	 //ÓÃStudent×÷·µ»ØÖµÒ²ÊÇÒ²¿ÉÒÔµÄ
-//	 virtual B * BuyTicket()
-//		 {
-//		 cout << "ÂòÆ±-´òÕÛ" << endl;
-//		 return nullptr;
-//		 }
-//	
-//};
-//
-// void Func(Person * ptr)
-//{
-//	 ptr->BuyTicket();
-//	 }
-// int main()
-// {
-//	 Person ps;
-//	 Student st;
-//	
-//		 Func(&ps);
-//	 Func(&st);
-//	
-//		 return 0;
-//	}
 //struct A
 //{
-//	 virtual ~A()
+//	virtual void func1()
 //	{
-//		cout << "~A()" << endl;
+//		cout << 'A' << endl;
+//	}
+//	virtual void func2()
+//	{
+//		cout << 'A' << "ã€Šã€Š" << endl;
 //	}
 //};
-//struct B:A
+//struct B
 //{
-//	virtual ~B()
+//	virtual void func1()
 //	{
-//		cout << "~B()" << endl;
-//		delete a;
-//    }
-//	int* a;
+//		cout << 'B' << endl;
+//	}
+//	virtual void func3()
+//	{
+//		cout << "love love" << endl;
+//	}
 //};
+//
 //int main()
 //{
-//	A* a = new A;
-//	A* b = new B;
-//	delete a;
-//	delete b;
+//	A a;
+//	B b;
 //	return 0;
 //}
-struct A
-{
-	virtual void func()
-	{
-		cout << "A" << endl;
-	}
-	int _a;
+//class Base {
+//2 public:
+//	3 virtual void func1() { cout << "Base::func1" << endl; }
+//	4 virtual void func2() { cout << "Base::func2" << endl; }
+//	5
+//		6 void func5() { cout << "Base::func5" << endl; }
+//7 protected:
+//	8 int a = 1;
+//	9
+//};
+//10
+//11 class Derive : public Base
+//12 {
+//13 public:
+//	14 // é‡å†™åŸºç±»çš„func1
+//		15 virtual void func1() { cout << "Derive::func1" << endl; }
+//	16 virtual void func3() { cout << "Derive::func1" << endl; }
+//	17
+//		18 void func4() { cout << "Derive::func4" << endl; }
+//19 protected:
+//	20 int b = 2;
+//	21 };
+//22
+//23 int main()
+//24 {
+//	25 Base b;
+//	26 Derive d;
+//	27
+//		28 return 0;
+//	 }â€‹
+class Base {
+public:
+	virtual void func1() { cout << "Base::func1" << endl; }
+	virtual void func2() { cout << "Base::func2" << endl; }
+
+	void func5() { cout << "Base::func5" << endl; }
+protected:
+	int a = 1;
 };
-struct B:A
+class Derive : public Base
 {
-	virtual void func()
-	{
-		cout << "B:A" << endl;
-	}
-	int _b;
+public:
+	// é‡å†™åŸºç±»çš„func1
+	virtual void func1() { cout << "Derive::func1" << endl; }
+	virtual void func3() { cout << "Derive::func1" << endl; }
+
+	void func4() { cout << "Derive::func4" << endl; }
+protected:
+	int b = 2;
 };
-struct C :A
+
+
+int main()
 {
-	virtual void func()
-	{
-		cout << "C:A" << endl;
-	}
-	int _c;
-};
-void func(A* _a)
-{
-	_a->func();
+	int i = 0;
+	static int j = 1;
+	int* p1 = new int;
+	const char* p2 = "xxxxxxxx";
+	printf("æ ˆ:%p\n", &i);
+	printf("é™æ€åŒº:%p\n", &j);
+	printf("å †:%p\n", p1);
+	printf("å¸¸é‡åŒº:%p\n", p2);
+
+	Base b;
+	Derive d;
+	Base* p3 = &b;
+	Derive* p4 = &d;
+
+	printf("Personè™šè¡¨åœ°å€:%p\n", *(int*)p3);
+	printf("Studentè™šè¡¨åœ°å€:%p\n", *(int*)p4);
+	printf("è™šå‡½æ•°åœ°å€:%p\n", &Base::func1);
+	printf("æ™®é€šå‡½æ•°åœ°å€:%p\n", &Base::func5);
+
+	return 0;
 }

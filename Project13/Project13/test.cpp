@@ -1,0 +1,32 @@
+#define _CRT_SECURE_NO_WARNINGS
+#include<iostream>
+using namespace std;
+
+//#include"set.h"
+#include"map.h"
+void TestRBTree1()
+{
+	map<int, int> t;
+	// 常规的测试用例
+	//int a[] = { 16, 3, 7, 11, 9, 26, 18, 14, 15 };
+	// 特殊的带有双旋场景的测试用例
+	int a[] = { 4, 2, 6, 1, 3, 5, 15, 7, 16, 14 };
+
+	for (auto e : a)
+	{
+		t.insert({ e,e });
+	}
+
+	auto e = t.begin();
+	while (e != t.end())
+	{
+
+	}
+}
+
+int main()
+{
+	TestRBTree1();
+
+	return 0;
+}

@@ -1,0 +1,8 @@
+﻿  test.cpp
+C:\Users\64868\Documents\学习\homework.c\2026-3-29\2026-3-29\test.cpp(26,12): warning C4244: “参数”: 从“time_t”转换到“unsigned int”，可能丢失数据
+C:\Users\64868\Documents\学习\homework.c\2026-3-29\2026-3-29\test.cpp(29,22): warning C4267: “参数”: 从“size_t”转换到“_Ty”，可能丢失数据
+C:\Users\64868\Documents\学习\homework.c\2026-3-29\2026-3-29\test.cpp(29,22): warning C4267:         with
+C:\Users\64868\Documents\学习\homework.c\2026-3-29\2026-3-29\test.cpp(29,22): warning C4267:         [
+C:\Users\64868\Documents\学习\homework.c\2026-3-29\2026-3-29\test.cpp(29,22): warning C4267:             _Ty=int
+C:\Users\64868\Documents\学习\homework.c\2026-3-29\2026-3-29\test.cpp(29,22): warning C4267:         ]
+  2026-3-29.vcxproj -> C:\Users\64868\Documents\学习\homework.c\2026-3-29\x64\Debug\2026-3-29.exe

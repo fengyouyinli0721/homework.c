@@ -1,0 +1,143 @@
+﻿  test.cpp
+C:\Users\64868\Documents\学习\homework.c\Project14\Project14\RBTree.h(174,6): error C2143: 语法错误: 缺少“;”(在“<”的前面)
+  (编译源文件“test.cpp”)
+      C:\Users\64868\Documents\学习\homework.c\Project14\Project14\RBTree.h(174,6):
+      模板实例化上下文(最早的实例化上下文)为
+          C:\Users\64868\Documents\学习\homework.c\Project14\Project14\RBTree.h(135,7):
+          在编译类模板“RBTree”时
+  
+C:\Users\64868\Documents\学习\homework.c\Project14\Project14\RBTree.h(174,2): error C4430: 缺少类型说明符 - 假定为 int。注意: C++ 不支持默认 int
+  (编译源文件“test.cpp”)
+  
+C:\Users\64868\Documents\学习\homework.c\Project14\Project14\RBTree.h(175,2): error C2334: “{”的前面有意外标记；跳过明显的函数体
+  (编译源文件“test.cpp”)
+  
+C:\Users\64868\Documents\学习\homework.c\Project14\Project14\_map.h(13,24): error C4430: 缺少类型说明符 - 假定为 int。注意: C++ 不支持默认 int
+  (编译源文件“test.cpp”)
+      C:\Users\64868\Documents\学习\homework.c\Project14\Project14\_map.h(13,24):
+      模板实例化上下文(最早的实例化上下文)为
+          C:\Users\64868\Documents\学习\homework.c\Project14\Project14\_map.h(9,8):
+          在编译类模板“bit::map”时
+          C:\Users\64868\Documents\学习\homework.c\Project14\Project14\_map.h(11,10):
+          在编译类“bit::map<K,V>::MapKeyOfT”时
+  
+C:\Users\64868\Documents\学习\homework.c\Project14\Project14\_map.h(13,34): error C2143: 语法错误: 缺少“,”(在“<”的前面)
+  (编译源文件“test.cpp”)
+  
+C:\Users\64868\Documents\学习\homework.c\Project14\Project14\_map.h(20,30): error C2065: “pair”: 未声明的标识符
+  (编译源文件“test.cpp”)
+  
+C:\Users\64868\Documents\学习\homework.c\Project14\Project14\_map.h(20,35): error C2059: 语法错误:“const”
+  (编译源文件“test.cpp”)
+  
+C:\Users\64868\Documents\学习\homework.c\Project14\Project14\_map.h(20,20): error C2062: 意外的类型“<error type>” 
+  (编译源文件“test.cpp”)
+  
+C:\Users\64868\Documents\学习\homework.c\Project14\Project14\_map.h(20,60): error C2039: "Iterator": 不是 "`global namespace'" 的成员
+  (编译源文件“test.cpp”)
+  
+C:\Users\64868\Documents\学习\homework.c\Project14\Project14\_map.h(20,77): error C2238: 意外的标记位于“;”之前
+  (编译源文件“test.cpp”)
+  
+C:\Users\64868\Documents\学习\homework.c\Project14\Project14\_map.h(21,30): error C2065: “pair”: 未声明的标识符
+  (编译源文件“test.cpp”)
+  
+C:\Users\64868\Documents\学习\homework.c\Project14\Project14\_map.h(21,35): error C2059: 语法错误:“const”
+  (编译源文件“test.cpp”)
+  
+C:\Users\64868\Documents\学习\homework.c\Project14\Project14\_map.h(21,20): error C2062: 意外的类型“<error type>” 
+  (编译源文件“test.cpp”)
+  
+C:\Users\64868\Documents\学习\homework.c\Project14\Project14\_map.h(21,60): error C2039: "ConstIterator": 不是 "`global namespace'" 的成员
+  (编译源文件“test.cpp”)
+  
+C:\Users\64868\Documents\学习\homework.c\Project14\Project14\_map.h(21,88): error C2238: 意外的标记位于“;”之前
+  (编译源文件“test.cpp”)
+  
+C:\Users\64868\Documents\学习\homework.c\Project14\Project14\_map.h(23,12): error C3646: “begin”: 未知重写说明符
+  (编译源文件“test.cpp”)
+  
+C:\Users\64868\Documents\学习\homework.c\Project14\Project14\_map.h(23,17): error C2059: 语法错误:“(”
+  (编译源文件“test.cpp”)
+  
+C:\Users\64868\Documents\学习\homework.c\Project14\Project14\_map.h(24,3): error C2334: “{”的前面有意外标记；跳过明显的函数体
+  (编译源文件“test.cpp”)
+  
+C:\Users\64868\Documents\学习\homework.c\Project14\Project14\_map.h(28,12): error C3646: “end”: 未知重写说明符
+  (编译源文件“test.cpp”)
+  
+C:\Users\64868\Documents\学习\homework.c\Project14\Project14\_map.h(28,15): error C2059: 语法错误:“(”
+  (编译源文件“test.cpp”)
+  
+C:\Users\64868\Documents\学习\homework.c\Project14\Project14\_map.h(29,3): error C2334: “{”的前面有意外标记；跳过明显的函数体
+  (编译源文件“test.cpp”)
+  
+C:\Users\64868\Documents\学习\homework.c\Project14\Project14\_map.h(33,18): error C3646: “begin”: 未知重写说明符
+  (编译源文件“test.cpp”)
+  
+C:\Users\64868\Documents\学习\homework.c\Project14\Project14\_map.h(33,23): error C2059: 语法错误:“(”
+  (编译源文件“test.cpp”)
+  
+C:\Users\64868\Documents\学习\homework.c\Project14\Project14\_map.h(34,3): error C2334: “{”的前面有意外标记；跳过明显的函数体
+  (编译源文件“test.cpp”)
+  
+C:\Users\64868\Documents\学习\homework.c\Project14\Project14\_map.h(38,18): error C3646: “end”: 未知重写说明符
+  (编译源文件“test.cpp”)
+  
+C:\Users\64868\Documents\学习\homework.c\Project14\Project14\_map.h(38,21): error C2059: 语法错误:“(”
+  (编译源文件“test.cpp”)
+  
+C:\Users\64868\Documents\学习\homework.c\Project14\Project14\_map.h(39,3): error C2334: “{”的前面有意外标记；跳过明显的函数体
+  (编译源文件“test.cpp”)
+  
+C:\Users\64868\Documents\学习\homework.c\Project14\Project14\_map.h(43,7): error C2143: 语法错误: 缺少“;”(在“<”的前面)
+  (编译源文件“test.cpp”)
+  
+C:\Users\64868\Documents\学习\homework.c\Project14\Project14\_map.h(43,3): error C4430: 缺少类型说明符 - 假定为 int。注意: C++ 不支持默认 int
+  (编译源文件“test.cpp”)
+  
+C:\Users\64868\Documents\学习\homework.c\Project14\Project14\_map.h(44,3): error C2334: “{”的前面有意外标记；跳过明显的函数体
+  (编译源文件“test.cpp”)
+  
+C:\Users\64868\Documents\学习\homework.c\Project14\Project14\_map.h(55,13): error C2065: “pair”: 未声明的标识符
+  (编译源文件“test.cpp”)
+  
+C:\Users\64868\Documents\学习\homework.c\Project14\Project14\_map.h(55,18): error C2059: 语法错误:“const”
+  (编译源文件“test.cpp”)
+  
+C:\Users\64868\Documents\学习\homework.c\Project14\Project14\_map.h(55,29): error C2059: 语法错误:“,”
+  (编译源文件“test.cpp”)
+  
+C:\Users\64868\Documents\学习\homework.c\Project14\Project14\_map.h(55,44): error C2238: 意外的标记位于“;”之前
+  (编译源文件“test.cpp”)
+  
+C:\Users\64868\Documents\学习\homework.c\Project14\Project14\_map.h(15,12): error C3861: “kv”: 找不到标识符
+  (编译源文件“test.cpp”)
+  
+C:\Users\64868\Documents\学习\homework.c\Project14\Project14\_map.h(15,12): error C2065: “kv”: 未声明的标识符
+  (编译源文件“test.cpp”)
+  
+C:\Users\64868\Documents\学习\homework.c\Project14\Project14\_map.h(50,4): error C2065: “pair”: 未声明的标识符
+  (编译源文件“test.cpp”)
+  
+C:\Users\64868\Documents\学习\homework.c\Project14\Project14\_map.h(50,4): error C3861: “pair”: 找不到标识符
+  (编译源文件“test.cpp”)
+  
+C:\Users\64868\Documents\学习\homework.c\Project14\Project14\_map.h(50,9): error C3861: “iterator”: 找不到标识符
+  (编译源文件“test.cpp”)
+  
+C:\Users\64868\Documents\学习\homework.c\Project14\Project14\_map.h(50,25): error C2065: “ret”: 未声明的标识符
+  (编译源文件“test.cpp”)
+  
+C:\Users\64868\Documents\学习\homework.c\Project14\Project14\_map.h(50,25): error C3861: “ret”: 找不到标识符
+  (编译源文件“test.cpp”)
+  
+C:\Users\64868\Documents\学习\homework.c\Project14\Project14\_map.h(51,11): error C3861: “ret”: 找不到标识符
+  (编译源文件“test.cpp”)
+  
+C:\Users\64868\Documents\学习\homework.c\Project14\Project14\_map.h(50,9): error C2065: “iterator”: 未声明的标识符
+  (编译源文件“test.cpp”)
+  
+C:\Users\64868\Documents\学习\homework.c\Project14\Project14\_map.h(51,11): error C2065: “ret”: 未声明的标识符
+  (编译源文件“test.cpp”)
+  

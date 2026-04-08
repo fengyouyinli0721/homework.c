@@ -1,0 +1,17 @@
+﻿  test.cpp
+C:\Users\64868\Documents\学习\homework.c\2026-4-8\2026-4-8\test.cpp(130,59): warning C4267: “参数”: 从“size_t”转换到“unsigned long”，可能丢失数据
+      C:\Users\64868\Documents\学习\homework.c\2026-4-8\2026-4-8\test.cpp(130,59):
+      模板实例化上下文(最早的实例化上下文)为
+          C:\Users\64868\Documents\学习\homework.c\2026-4-8\2026-4-8\test.cpp(207,24):
+          查看对正在编译的 类 模板 实例化“_hash_table<int,int>”的引用
+          C:\Users\64868\Documents\学习\homework.c\2026-4-8\2026-4-8\test.cpp(126,7):
+          在编译 类 模板 成员函数“bool _hash_table<int,int>::insert(const std::pair<K,V> &)”时
+          with
+          [
+              K=int,
+              V=int
+          ]
+              C:\Users\64868\Documents\学习\homework.c\2026-4-8\2026-4-8\test.cpp(208,10):
+              请参阅 "main" 中对 "_hash_table<int,int>::insert" 的第一个引用
+  
+  2026-4-8.vcxproj -> C:\Users\64868\Documents\学习\homework.c\2026-4-8\x64\Debug\2026-4-8.exe

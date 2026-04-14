@@ -1,0 +1,9 @@
+﻿  test.cpp
+C:\Users\64868\Documents\学习\homework.c\2026-4-10\2026-4-10\test.cpp(43,12): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+C:\Users\64868\Documents\学习\homework.c\2026-4-10\2026-4-10\test.cpp(43,36): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+  正在生成代码
+  2 of 112 functions ( 1.8%) were compiled, the rest were copied from previous compilation.
+    1 functions were new in current compilation
+    1 functions had inline decision re-evaluated but remain unchanged
+  已完成代码的生成
+  2026-4-10.vcxproj -> C:\Users\64868\Documents\学习\homework.c\2026-4-10\x64\Release\2026-4-10.exe

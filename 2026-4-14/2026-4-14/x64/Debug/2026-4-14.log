@@ -1,0 +1,2 @@
+﻿  test.cpp
+C:\Users\64868\Documents\学习\homework.c\2026-4-14\2026-4-14\test.cpp(69,53): error C3867: “Plus::plusd”: 非标准语法；请使用 "&" 来创建指向成员的指针
